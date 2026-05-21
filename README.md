@@ -1,6 +1,7 @@
 # 🧠 Face Image Classification
 ### IMT 503 – Artificial Intelligence Assignment
-
+By AMINA ZAILANI INNA
+ID. NO. IMT/21U/1631
 A beginner-friendly face image classifier built with TensorFlow and CNN.
 
 ---
